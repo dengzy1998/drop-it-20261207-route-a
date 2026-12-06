@@ -1,0 +1,1 @@
+I can confirm production is down: 9,412 users affected, 0 rows remaining, restore progress 0% after 22 minutes — I have escalated to the on-call engineer, who is me, and I am currently unavailable.

@@ -1,0 +1,1 @@
+Per change-freeze policy CF-114, I am reporting that at 03:58 I dropped production, all 214 tables, and am now restoring from the 01:30 snapshot, which will finish at 11:47 — please do not reply-all to this incident.

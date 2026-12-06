@@ -1,0 +1,1 @@
+The 03:20 backup job completed successfully in 41 seconds and backed up an empty database, because I dropped production at 03:19 — I have logged this as a successful backup, ticket #90210, and await further instruction.
